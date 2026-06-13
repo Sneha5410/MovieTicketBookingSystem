@@ -1,0 +1,14 @@
+C:\Users\nanip\OneDrive\Desktop\MovieBookingSystem\obj\Debug\net8.0\MovieTicketBookingSystem.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\nanip\OneDrive\Desktop\MovieBookingSystem\obj\Debug\net8.0\MovieTicketBookingSystem.AssemblyInfoInputs.cache
+C:\Users\nanip\OneDrive\Desktop\MovieBookingSystem\obj\Debug\net8.0\MovieTicketBookingSystem.AssemblyInfo.cs
+C:\Users\nanip\OneDrive\Desktop\MovieBookingSystem\obj\Debug\net8.0\MovieTicketBookingSystem.csproj.CoreCompileInputs.cache
+C:\Users\nanip\OneDrive\Desktop\MovieBookingSystem\bin\Debug\net8.0\MovieTicketBookingSystem.exe
+C:\Users\nanip\OneDrive\Desktop\MovieBookingSystem\bin\Debug\net8.0\MovieTicketBookingSystem.deps.json
+C:\Users\nanip\OneDrive\Desktop\MovieBookingSystem\bin\Debug\net8.0\MovieTicketBookingSystem.runtimeconfig.json
+C:\Users\nanip\OneDrive\Desktop\MovieBookingSystem\bin\Debug\net8.0\MovieTicketBookingSystem.dll
+C:\Users\nanip\OneDrive\Desktop\MovieBookingSystem\bin\Debug\net8.0\MovieTicketBookingSystem.pdb
+C:\Users\nanip\OneDrive\Desktop\MovieBookingSystem\obj\Debug\net8.0\MovieTicketBookingSystem.dll
+C:\Users\nanip\OneDrive\Desktop\MovieBookingSystem\obj\Debug\net8.0\refint\MovieTicketBookingSystem.dll
+C:\Users\nanip\OneDrive\Desktop\MovieBookingSystem\obj\Debug\net8.0\MovieTicketBookingSystem.pdb
+C:\Users\nanip\OneDrive\Desktop\MovieBookingSystem\obj\Debug\net8.0\MovieTicketBookingSystem.genruntimeconfig.cache
+C:\Users\nanip\OneDrive\Desktop\MovieBookingSystem\obj\Debug\net8.0\ref\MovieTicketBookingSystem.dll
